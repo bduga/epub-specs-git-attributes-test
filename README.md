@@ -1,3 +1,5 @@
+DO NOT MERGE
+
 ![W3C Logo](https://www.w3.org/Icons/w3c_home)
 
 # Repository for EPUB 3 Revisions
