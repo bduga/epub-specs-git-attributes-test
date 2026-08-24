@@ -1,3 +1,4 @@
+DO NOT MERGE - autocrlf=false, text=auto
 ![W3C Logo](https://www.w3.org/Icons/w3c_home)
 
 # Repository for EPUB 3 Revisions
